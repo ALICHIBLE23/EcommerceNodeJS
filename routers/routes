@@ -1,0 +1,18 @@
+/signup POST create user
+/login POST check user
+/profile/userID GET user profile
+/profile/userID/update PUT update user profile
+/profile/userID/delete DELETE remove user
+
+/products/create POST create a products
+/products GET read all products
+/products/id GET One product
+/products/id/update PUT to update it
+/products/id/delete DELETE to remove it
+
+/cart GET cart details
+/cart/add POST add item
+/cart/delete/id DELETE remove item
+/cart/update/id PUT update it
+
+/checkout POST to checkout
